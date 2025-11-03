@@ -1,0 +1,22 @@
+:root {
+  --bg:          #E8E3DD;
+  --cell-light:  #F6F4F1;
+  --cell-dark:   #B2A8A0;
+  --mark-color:  #4A382E;
+  --text-color:  #3A302A;
+  --shadow:      rgba(0,0,0,0.12);
+}
+
+html {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}

@@ -1,0 +1,23 @@
+.cell {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  font-size: 50px;
+  align-items: center;
+  justify-content: center;
+  color: var(--mark-color);
+}
+
+.cell:empty {
+  cursor: pointer;
+}
+
+.row:nth-child(even) .cell:nth-child(odd),
+.row:nth-child(odd) .cell:nth-child(even) {
+  background-color: var(--cell-dark);
+}
+
+.row:nth-child(even) .cell:nth-child(even),
+.row:nth-child(odd) .cell:nth-child(odd) {
+  background-color: var(--cell-light);
+}
